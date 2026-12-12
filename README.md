@@ -2,9 +2,9 @@
 
 闭源 Android 通用 Agent。此仓库仅发布安装包、更新说明和第三方许可声明。
 
-[下载 1.0.0 APK](https://github.com/huasq49/LikeCodex-Releases/releases/download/v1.0.0/LikeCodex.apk) · [备用下载](https://likecodex.tolike.cn/download/LikeCodex.apk)
+[下载 1.0.1 APK](https://github.com/huasq49/LikeCodex-Releases/releases/download/v1.0.1/LikeCodex.apk) · [镜像下载与测速](https://likecodex.tolike.cn/download)
 
-一个安装包，支持 ARM64 / x86_64，最低 Android 8.0。正式签名发布，自动从 GitHub 获取签名更新信息，比较原站、官网及镜像线路并校验下载文件。
+一个安装包，支持 ARM64 / x86_64，最低 Android 8.0。正式签名发布，自动从 GitHub 获取签名更新信息，比较 GitHub 原站及镜像线路并校验下载文件。
 
 ## 本版更新
 
@@ -22,6 +22,6 @@
 
 ## 完整性
 
-SHA-256：`c254d5f508328571ec6c25721b335fbdf5369c875db3b7d6159cdfcfe3ec8a19`
+SHA-256：`4a7b8e1ffdb3c94374cd1993e9bb5a74ca368490abab5c29489d852e41202a27`
 
 自有应用代码闭源。OpenAI Codex 及其他第三方组件保留各自许可，见 THIRD-PARTY-NOTICES。本应用与 OpenAI 无官方关联。
