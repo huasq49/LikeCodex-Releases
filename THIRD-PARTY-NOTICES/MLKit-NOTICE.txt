@@ -1,0 +1,8 @@
+Google ML Kit Text Recognition (bundled Latin and Chinese models), version 16.0.1.
+Copyright Google LLC. Supplied under Google's applicable ML Kit / Google API terms.
+Documentation and applicable terms: https://developers.google.com/ml-kit/terms
+Android library setup: https://developers.google.com/ml-kit/vision/text-recognition/v2/android
+The bundled recognition models run on the device. LikeCodex does not send OCR input to a recognition API.
+
+AndroidX WorkManager is licensed under Apache License 2.0.
+https://www.apache.org/licenses/LICENSE-2.0
