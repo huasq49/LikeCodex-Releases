@@ -25,6 +25,6 @@
 
 ## 完整性
 
-SHA-256：`921494daaeb130718a2ab98f5ccc04c83c2bcca6fbabb330cadeaad8fb011c83`
+SHA-256：`3982ebcfa3bbd0ee713043dbe88b1363d81fc9f3d227075db2dd1086709eec84`
 
 自有应用代码闭源。OpenAI Codex 及其他第三方组件保留各自许可，见 THIRD-PARTY-NOTICES。本应用与 OpenAI 无官方关联。
