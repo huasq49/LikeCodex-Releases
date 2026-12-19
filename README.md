@@ -1,29 +1,27 @@
-# LikeCodex
+# Pocket Agent · LikeCodex
 
-闭源 Android 通用 Agent。此仓库仅发布安装包、更新说明和第三方许可声明。
+Android 手机上的 AI 工作区。闭源发行，仅提供安装包、版本说明和第三方许可。
 
-[下载 1.2.3 APK](https://github.com/huasq49/LikeCodex-Releases/releases/download/v1.2.3/LikeCodex.apk) · [镜像下载与测速](https://likecodex.tolike.cn/download)
+[下载 2.0.0 APK](https://github.com/huasq49/LikeCodex-Releases/releases/download/v2.0.0/LikeCodex.apk) · [官网与镜像测速](https://likecodex.tolike.cn/download) · [入门指南](https://likecodex.tolike.cn/docs)
 
-一个安装包，支持 ARM64 / x86_64，最低 Android 8.0。正式签名发布，自动从 GitHub 获取签名更新信息，比较 GitHub 原站及镜像线路并校验下载文件。
+Android 8.0 及以上，ARM64 / x86_64。一个正式签名安装包。
 
 ## 本版更新
 
-# LikeCodex 1.2.3
+升级前请先在 LikeCodex 1.x 导出重要会话和项目，保存好模型配置。新版沿用包名和签名，会覆盖旧版。旧会话、密钥、账号、定时任务与云同步状态不会自动迁移。
 
-- 自动模式也能显示需求澄清选项，不再依赖仅 Plan 模式可用的核心提问工具；执行命令仍按当前模式处理。
-- 执行途中缺少影响目标或结果的关键条件时，暂停相关步骤询问，收到回答后继续已有进度。
-- 提问上滑面板同时支持选项、补充说明和直接自由填写；未回答不默认选择，不重复提交。已有扩展工具的旧会话可使用兼容入口，历史记录保留。
-- Agent 必须先判断任务是否需要面板：简单问答和单步操作直接处理，多阶段或需要跟踪进度时创建。任务成功后悬浮面板自动关闭，执行记录保留在对话中。
-- 注册和重置密码验证邮件已改为 HTML 模板，兼容纯文本收信；服务端已部署。
+- LikeCodex 更名为 Pocket Agent。无需注册或登录，打开即进入手机工作区。
+- 在「设置 → 模型接口」添加 HTTPS 地址、密钥和模型。手机执行任务与工具，模型推理需要联网，费用由所选服务商收取。
+- 按接口筛选和搜索模型，支持获取列表和手填 ID。AI 默认简短回答。
+- 悬浮输入区底层透明。成功写入的文件和打包产物在对话中显示独立卡片，可查看、另存或分享。
+- 对话中查看任务进度、补充要求、审批操作和预览文件，支持消息排队和会话历史。
+- 可导入项目副本、查看变更、执行受限命令、导出产物及配置 SSH 部署目标。导入的副本不会自动写回原目录。
+- 正式版自动检查签名更新，支持 GitHub 和镜像下载。官网不托管 APK。
 
-沿用正式签名和单一 APK，通过 GitHub 与镜像直接下载更新，不使用官网服务器存放安装包。
+本版不包含旧版电脑 Codex 连接、账号云同步、离线模型或完整开发工具链。下载文件名保留 LikeCodex.apk，安装后显示 Pocket Agent。
 
-模型权重不随 APK 提供。在线模型、向量、音视频服务需要自行配置可用接口及账户；完整 Linux / Python / Node / JDK / Android SDK 未随包提供。复杂 Office 功能、平台专有协议、企业系统连接器及不同真机环境仍需适配或验收。
+## SHA-256
 
-151 项单元测试通过，Lint 无错误。界面与功能实测范围以各版验证记录为准；第三方在线模型质量及不同真机环境仍需实测。
+`d3c30e86af067e46e041fd9803dc575cd7e3d0ac1454267d8704b08cfa07babb`
 
-## 完整性
-
-SHA-256：`7214ee839c52a81f9ae1d9e67774f413afcbf38c923fb1cef660b82a7d1a1f10`
-
-自有应用代码闭源。OpenAI Codex 及其他第三方组件保留各自许可，见 THIRD-PARTY-NOTICES。本应用与 OpenAI 无官方关联。
+第三方组件保留各自许可，见 THIRD-PARTY-NOTICES。部分声明适用于旧版 LikeCodex。
