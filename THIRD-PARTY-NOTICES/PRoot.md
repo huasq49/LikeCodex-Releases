@@ -1,0 +1,1 @@
+PRoot (GPL), talloc (LGPL) and third-party build scripts. Complete corresponding source, license texts and rebuild instructions for these separate executables are supplied inside the APK in assets/proot-sources.zip. Extract with any ZIP reader. Third-party licenses are unaffected by application licensing.
